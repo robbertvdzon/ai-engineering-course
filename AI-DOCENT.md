@@ -4,17 +4,23 @@ Bouw vóór de eerste les een eigen kennisbank op. De [werklijst](docent/werklij
 
 ## Startopdracht voor je AI-assistent
 
-> Werk in de nieuwe lokale map ai-trainer. Controleer eerst of het startpakket is uitgepakt en lees README.md en studie/DOCENT.md. Initialiseer hier zo nodig een lokale Git-repository. Gebruik geen bestaande repo met andere gegevens. Werk alle 58 selecties in studie/controles/werklijst.csv af, te beginnen met T04 en AI-901. Volg de officiële leertrajecten, documenteer iedere eenheid in de brontaal en koppel de stof aan de zes modules. Controleer de inhoud en de links. Registreer ook blokkades, onbeproefde oefeningen en de eerstvolgende stap. Hervat eerder werk zonder het te overschrijven. Maak een eindrapport per selectie. Begin nog niet met lesgeven. Publiceer niets.
+> Bouw in de geopende map ai-trainer mijn eigen lokale trainerrepo. Lees eerst https://robbertvdzon.github.io/ai-engineering-course/AI-DOCENT.md en volg de instructies daarin. Gebruik https://robbertvdzon.github.io/ai-engineering-course/ als centrale bron voor de modules, opdrachten en cursuslijst. Maak de mappen, HTML-overzichten en registers aan. Behoud eerder werk. Onderzoek alle 58 selecties uit docent/werklijst.csv op de cursuswebsite, te beginnen met T04 en AI-901. Documenteer elke eenheid in de brontaal. Controleer je werk, noteer blokkades en bewaar na elk onderdeel de voortgang en de volgende stap. Geef nog geen les. Publiceer niets.
 
 Gebruik een assistent met toegang tot internet en een eigen schrijfbare map. Kan hij geen bestanden bewaren, laat hem de bijgewerkte dossiers en registers als bestanden teruggeven. Zonder brontoegang blijft de inhoud ongecontroleerd.
 
-## 1. Maak een eigen werkmap
+## 1. Bouw de trainerrepo op
 
-Pak het [startpakket](docent/ai-trainer.zip) uit buiten de openbare cursusmap. Gebruik de meegeleverde registers in `studie/controles/` en het sjabloon `studie/dossier.md`. De CSV-bestanden gebruiken UTF-8 en een puntkomma als scheidingsteken. Bewaar de openbare voorbeelden ongewijzigd.
+Werk in een lege map `ai-trainer` buiten de cursusrepo. Initialiseer daar een lokale Git-repo met `git init -b main` als die ontbreekt. Hervat een bestaande trainer via zijn README en registers. Stop bij een onbekende, gevulde map. Maak geen externe repository aan en publiceer niets.
 
-- Houd één rij per selectie in de werklijst. De kolom modules verwijst naar de zes opdrachten. Een lege modulekolom betekent aanvullende stof. Werk eerst in volgorde van de modules en verwerk daarna alle overige selecties.
-- Vul per ID het bestaande HTML-dossier in, bijvoorbeeld `studie/opleidingen/T04.html`. Gebruik de onderdelen uit het dossiersjabloon. Volg de links vanuit elk dossier naar de bijbehorende registers. Geef ieder brononderdeel een blijvende sleutel, bijvoorbeeld T04-001. Gebruik bij gedeeld materiaal één dossier met verwijzingen vanuit alle betrokken opleidingen.
-- Bewaar toegestane bronbestanden lokaal in `studie/prive/` of `gh300/prive/`. Deze mappen blijven buiten Git. Schrijf geen accountgegevens, privénotities of bronarchieven naar de openbare cursusrepo.
+Gebruik [de openbare cursus](https://robbertvdzon.github.io/ai-engineering-course/) als basis voor alle relatieve bronlinks in deze handleiding. Lees de [werklijst](docent/werklijst.csv), het [onderdelenregister](docent/onderdelen.csv) en het [dossiersjabloon](docent/dossier.md). Stop de inventarisatie met een concrete melding als de werklijst ontbreekt. Verzin geen cursusgegevens.
+
+- **Startpagina.** Maak `README.md`, `index.html` en `style.css`. Link vanuit de startpagina naar de lokale kennisbank, voortgang, persoonlijke route en de zes openbare modules (`module-1.html` t/m `module-6.html` op de cursuswebsite). Verwijs ook naar de openbare lessen, Duinlijn-opdrachten en cursustabel. Bewaar geen tweede versie van deze cursuspagina’s.
+- **Registers.** Maak `studie/controles/werklijst.csv` met één rij per bron-ID en `studie/controles/onderdelen.csv` met één rij per leereenheid. Gebruik de kolommen van de openbare voorbeelden, UTF-8 en een puntkomma als scheidingsteken. Lees bij hervatten de actuele openbare werklijst en verwerk verschillen op ID. Behoud bestaande statussen en bewijs. Een lege modulekolom betekent aanvullende stof. Werk ook deze bronnen af.
+- **Dossiers.** Maak `studie/CATALOGUS.md` en `studie/index.html` met links naar alle 58 dossiers in `studie/opleidingen/`. Maak bijvoorbeeld `T04.html` met de velden van het dossiersjabloon, de officiële URL, status en links naar de registers. Geef iedere eenheid een blijvende sleutel zoals T04-001. Verwijs bij overlap vanuit meerdere opleidingen naar dezelfde inhoud.
+- **Docentmateriaal.** Maak per toepasselijke bron een bestand met de bron-ID als naam, zoals `studie/examens/AI-901.md`. Gebruik onder `studie/` de mappen `examens/`, `koppeling/`, `controle/`, `kennisvragen/`, `verdieping/`, `oefeningen/`, `academie/` en `praktijk/`. Leg de werkwijze en de link naar deze instructies vast in `studie/DOCENT.md`.
+- **Begeleiding.** Maak onder `studie/` de bestanden `PROFIEL.md`, `MIJN-ROUTE.md`, `HANDBOEK.md`, `lesjournaal.html` en per cursus `voortgang/ID.md`. Gebruik voor GH-300 en T08 samen `GH-300-voortgang.md`. Begin zonder persoonlijke resultaten.
+- **Overzichten.** Maak onder `studie/` de pagina’s `voortgang.html`, `budget.html` en `actualiteit.html` en het controleplan `MAANDCONTROLE.md`. Houd docentonderzoek en persoonlijke lesvoortgang apart. Geef ieder lokaal HTML-bestand een link terug naar de startpagina.
+- **Privébestanden.** Sluit `studie/prive/`, `gh300/prive/` en `.env*` uit in `.gitignore` voordat je lokaal toegestane bronbestanden bewaart. Bewaar geen inloggegevens. Controleer met `git status --short --ignored` of de uitsluitingen werken.
 
 ## 2. Bepaal de omvang van elke bron
 
