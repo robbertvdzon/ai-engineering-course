@@ -13,6 +13,12 @@ Een Nederlandstalige praktijkopleiding voor softwareontwikkelaars. Ontwerp, test
 
 Module 1 bevat zes begeleide lessen. Modules 2 t/m 6 hebben praktijkopdrachten, technieken en acceptatiecriteria. Externe opleidingen blijven bij de aanbieders.
 
+## Cursussen en modules
+
+[Doorzoek de 58 bronnen](https://robbertvdzon.github.io/ai-engineering-course/bronnen.html) of [download de tabel](docent/werklijst.csv). Per bron vind je het doel, de behandelde technieken en de gekoppelde modules. Aanvullende bronnen staan buiten de zes kernmodules.
+
+De zes modulepagina’s in deze repository zijn de hoofdversie voor de opdrachten en technieken. Verwijs vanuit een eigen docentomgeving naar de module en het onderdeel. Bewaar eigen lesvoorbereiding en persoonlijke begeleiding apart. Houd bij wijzigingen de bron-ID’s in de werklijst, de cursustabel en de modulepagina’s gelijk.
+
 ## Een eigen AI-docent voorbereiden
 
 Geef je assistent de [docentinstructies](AI-DOCENT.md) en de [werklijst van alle 58 bronnen](docent/werklijst.csv). De instructies beschrijven hoe de docent de opleidingen zelfstandig doorneemt, documenteert, controleert en koppelt aan de zes modules. Bewaar de eigen kennisbank buiten deze openbare repository.
