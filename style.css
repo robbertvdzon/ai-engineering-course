@@ -46,3 +46,9 @@ img{max-width:100%}nav{gap:12px 20px}article,header,aside,.card{overflow-wrap:an
 @media(min-width:851px){#catalogus thead th:first-child{width:16%}#catalogus thead th:nth-child(2){width:29%}#catalogus thead th:last-child{width:14%}}
 @media(max-width:1020px){#filters:not([hidden]){grid-template-columns:1fr 1fr}#filters label:first-child{grid-column:1/-1}}
 @media(max-width:500px){#filters:not([hidden]){grid-template-columns:1fr}}
+
+#start li{margin-bottom:12px;max-width:82ch}
+#kopie{color:white;background:#113f41;border:0;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;padding:9px 15px}
+#voorbereiding details[open] summary{margin-bottom:12px}
+#voorbereiding li{margin:8px 0}
+#voorbereiding,#start,#les,#overzicht{overflow-wrap:anywhere;scroll-margin-top:16px}

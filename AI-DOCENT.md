@@ -4,17 +4,17 @@ Bouw vóór de eerste les een eigen kennisbank op. De [werklijst](docent/werklij
 
 ## Startopdracht voor je AI-assistent
 
-> Lees AI-DOCENT.md in de openbare cursusrepo en volg de werkwijze hieronder. Maak buiten de publieke repo een eigen, besloten werkmap. Verwerk alle 58 regels van docent/werklijst.csv, ook de aanvullende bronnen. Begin met T04 en AI-901 voor module 1. Volg elk leertraject onderdeel voor onderdeel. Schrijf eigen inhoudelijke notities, controleer ze aan de hand van de bron en koppel ze aan de opdrachten. Houd ontbrekende toegang en onbeproefde activiteiten zichtbaar. Bewaar na elk onderdeel de voortgang en de volgende stap. Hervat eerder werk. Rapporteer per ronde wat werkelijk is bekeken, uitgevoerd en gecontroleerd. Geef nog geen les en publiceer niets.
+> Werk in de nieuwe lokale map ai-trainer. Controleer eerst of het startpakket is uitgepakt en lees README.md en studie/DOCENT.md. Initialiseer hier zo nodig een lokale Git-repository. Gebruik geen bestaande repo met andere gegevens. Werk alle 58 selecties in studie/controles/werklijst.csv af, te beginnen met T04 en AI-901. Volg de officiële leertrajecten, documenteer iedere eenheid in de brontaal en koppel de stof aan de zes modules. Controleer de inhoud en de links. Registreer ook blokkades, onbeproefde oefeningen en de eerstvolgende stap. Hervat eerder werk zonder het te overschrijven. Maak een eindrapport per selectie. Begin nog niet met lesgeven. Publiceer niets.
 
 Gebruik een assistent met toegang tot internet en een eigen schrijfbare map. Kan hij geen bestanden bewaren, laat hem de bijgewerkte dossiers en registers als bestanden teruggeven. Zonder brontoegang blijft de inhoud ongecontroleerd.
 
 ## 1. Maak een eigen werkmap
 
-Kopieer [werklijst.csv](docent/werklijst.csv), [onderdelen.csv](docent/onderdelen.csv) en [dossier.md](docent/dossier.md) naar de besloten werkmap. De CSV-bestanden gebruiken UTF-8 en een puntkomma als scheidingsteken. Bewaar de openbare voorbeelden ongewijzigd.
+Pak het [startpakket](docent/ai-trainer.zip) uit buiten de openbare cursusmap. Gebruik de meegeleverde registers in `studie/controles/` en het sjabloon `studie/dossier.md`. De CSV-bestanden gebruiken UTF-8 en een puntkomma als scheidingsteken. Bewaar de openbare voorbeelden ongewijzigd.
 
 - Houd één rij per selectie in de werklijst. De kolom modules verwijst naar de zes opdrachten. Een lege modulekolom betekent aanvullende stof. Werk eerst in volgorde van de modules en verwerk daarna alle overige selecties.
-- Maak per ID een eigen map, bijvoorbeeld bronnen/T04/. Kopieer het dossiersjabloon naar die map. Geef ieder brononderdeel een blijvende sleutel, bijvoorbeeld T04-001. Gebruik bij gedeeld materiaal één dossier met verwijzingen vanuit alle betrokken opleidingen.
-- Gebruik afzonderlijke mappen voor eigen lesplannen, controles en persoonlijke voortgang. Schrijf geen accountgegevens, privénotities of bronarchieven naar de openbare cursusrepo.
+- Vul per ID het bestaande HTML-dossier in, bijvoorbeeld `studie/opleidingen/T04.html`. Gebruik de onderdelen uit het dossiersjabloon. Volg de links vanuit elk dossier naar de bijbehorende registers. Geef ieder brononderdeel een blijvende sleutel, bijvoorbeeld T04-001. Gebruik bij gedeeld materiaal één dossier met verwijzingen vanuit alle betrokken opleidingen.
+- Bewaar toegestane bronbestanden lokaal in `studie/prive/` of `gh300/prive/`. Deze mappen blijven buiten Git. Schrijf geen accountgegevens, privénotities of bronarchieven naar de openbare cursusrepo.
 
 ## 2. Bepaal de omvang van elke bron
 
@@ -56,3 +56,11 @@ Schrijf per les een Nederlandstalig plan met bron-ID’s, voorkennisvraag, korte
 ## 6. Controleer de actualiteit maandelijks
 
 Herhaal maandelijks de controle van de officiële inhoudsopgaven, examengidsen, versies, toegang en prijzen. Zoek bij dezelfde aanbieders naar nieuwe relevante opleidingen. Noteer kandidaten met meerwaarde en overlap apart. Bewaar per ronde een gedateerd wijzigingsverslag, de laatste geslaagde controle en een lijst met te herzien lessen. Behoud eerdere notities en persoonlijke resultaten. Deze handleiding plant zelf geen automatische taak in.
+
+## 7. Controleer de trainerrepo
+
+- Open `index.html`. Volg de route naar alle zes modules en controleer vanuit `studie/index.html` de 58 dossiers. Werk de HTML-overzichten bij wanneer je de registers wijzigt. De pagina’s zijn statisch.
+- Houd de inhoudsopgave, URL’s, status en controledatum in `studie/CATALOGUS.md` en de twee CSV-registers gelijk. Bewaar per maand de broninventaris en een afzonderlijk wijzigingsrapport in `studie/controles/`.
+- Gebruik per selectie de bestaande bestanden voor examendoelen, koppelingen, oefeningen en verdieping. Zet eigen oefenvragen met motivatie in de kennisbank. Maak zo nodig een nieuw bestand onder dezelfde ID. GH-300 en T08 delen `studie/GH-300-voortgang.md`.
+- Noteer persoonlijke beheersing alleen op basis van antwoorden van de cursist. Werk na een gesprek `studie/PROFIEL.md`, `studie/MIJN-ROUTE.md`, `studie/lesjournaal.html` en de betreffende voortgangsrijen bij. Bewaar een samenvatting, bewijs, onzekerheden, gewenste herhaling en volgende vraag. Laat de persoonlijke registers leeg tijdens de voorbereiding.
+- Rapporteer per ID hoeveel onderdelen zijn gecontroleerd, waar bewijs staat en wat nog ontbreekt. Controleer dat elke geregistreerde sleutel naar een bestaande les verwijst. Markeer een niet toegankelijke cursus nooit als voltooid.

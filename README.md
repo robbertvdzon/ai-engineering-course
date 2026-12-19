@@ -21,6 +21,6 @@ De zes modulepagina’s in deze repository zijn de hoofdversie voor de opdrachte
 
 ## Een eigen AI-docent voorbereiden
 
-Geef je assistent de [docentinstructies](AI-DOCENT.md) en de [werklijst van alle 58 bronnen](docent/werklijst.csv). De instructies beschrijven hoe de docent de opleidingen zelfstandig doorneemt, documenteert, controleert en koppelt aan de zes modules. Bewaar de eigen kennisbank buiten deze openbare repository.
+Pak het [startpakket voor ai-trainer](docent/ai-trainer.zip) uit in een eigen map. Geef je assistent de [docentinstructies](AI-DOCENT.md) en de [werklijst van alle 58 bronnen](docent/werklijst.csv). De instructies beschrijven hoe de docent de opleidingen zelfstandig doorneemt, documenteert, controleert en koppelt aan de zes modules. Bewaar de eigen kennisbank buiten deze openbare repository.
 
-[Lees de handleiding op de website](https://robbertvdzon.github.io/ai-engineering-course/voorbereiding.html) · [Onderdelenregister](docent/onderdelen.csv) · [Dossiersjabloon](docent/dossier.md)
+[Lees de handleiding op de website](https://robbertvdzon.github.io/ai-engineering-course/docent.html#start) · [Onderdelenregister](docent/onderdelen.csv) · [Dossiersjabloon](docent/dossier.md)
