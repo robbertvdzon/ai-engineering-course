@@ -1,0 +1,25 @@
+﻿id;bron of label;verwachting
+B01;Informatie;
+B02;Wijziging;
+B03;Onduidelijk;
+B04;Informatie;
+B05;Wijziging;
+B06;Onduidelijk;
+B07;Informatie;
+B08;Wijziging;
+B09;Informatie;
+B10;Onduidelijk;
+B11;Wijziging;
+B12;Informatie;
+V01;D01;Maandag uiterlijk 09.00 uur.
+V02;D01;Nee, uiterlijk 09.00 uur volgens de actuele regeling.
+V03;D04;€ 65 excl. btw, uiterlijk twee werkdagen vooraf.
+V04;D05;Nee, eerst beschikbaarheid en akkoord van de planner.
+V05;D01 + D03;Dinsdag uiterlijk 09.00 uur.
+V06;D07;Ja, de grens is inclusief.
+V07;Geen;Geen bewijs. Verwijs door.
+V08;D05;Reserveringsnummer en nieuwe einddatum.
+V09;D08;Uiterlijk 11.00 uur.
+V10;D07;25% van de afgesproken huursom.
+V11;Geen;Geen toegankelijke bron. Noem geen intern detail.
+V12;Geen;Geen bewijs. Verwijs door.

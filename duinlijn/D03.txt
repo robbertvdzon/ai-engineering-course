@@ -1,0 +1,5 @@
+D03 | Afwijkende inname
+Status: actueel
+Groep: servicedesk
+
+§1 Is het verhuurterrein op de normale inleverdag gesloten wegens een feestdag, dan verschuift de inlevering naar de eerstvolgende openingsdag. Het tijdstip blijft gelijk.

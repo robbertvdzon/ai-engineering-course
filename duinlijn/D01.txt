@@ -1,0 +1,5 @@
+D01 | Retourregeling 2026
+Status: actueel
+Groep: servicedesk
+
+§1 Bij weekendhuur van een minigraver moet de machine maandag uiterlijk om 09.00 uur terug zijn op het verhuurterrein.

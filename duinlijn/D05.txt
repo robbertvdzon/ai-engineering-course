@@ -1,0 +1,5 @@
+D05 | Huurverlenging
+Status: actueel
+Groep: servicedesk
+
+§1 Voor verlenging zijn het reserveringsnummer en de nieuwe einddatum verplicht. Pas na controle van beschikbaarheid en akkoord van de planner is de verlenging definitief.
