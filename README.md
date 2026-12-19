@@ -12,3 +12,9 @@ Een Nederlandstalige praktijkopleiding voor softwareontwikkelaars. Ontwerp, test
 6. [Architectuur en governance](module-6.html) — Onderbouw een besluit over invoering bij 2.000 medewerkers.
 
 Module 1 bevat zes begeleide lessen. Modules 2 t/m 6 hebben praktijkopdrachten, technieken en acceptatiecriteria. Externe opleidingen blijven bij de aanbieders.
+
+## Een eigen AI-docent voorbereiden
+
+Geef je assistent de [docentinstructies](AI-DOCENT.md) en de [werklijst van alle 58 bronnen](docent/werklijst.csv). De instructies beschrijven hoe de docent de opleidingen zelfstandig doorneemt, documenteert, controleert en koppelt aan de zes modules. Bewaar de eigen kennisbank buiten deze openbare repository.
+
+[Lees de handleiding op de website](https://robbertvdzon.github.io/ai-engineering-course/voorbereiding.html) · [Onderdelenregister](docent/onderdelen.csv) · [Dossiersjabloon](docent/dossier.md)
