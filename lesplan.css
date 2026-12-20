@@ -1,0 +1,9 @@
+
+table.plan{display:table;min-width:0;width:100%;table-layout:auto;border-collapse:collapse;font:inherit;font-size:.95rem;background:white;margin:1rem 0 2.5rem;color:#153437}
+.plan thead{display:table-header-group}.plan tbody{display:table-row-group}.plan tr{display:table-row;border:0}
+.plan th,.plan td{display:table-cell;text-align:left;padding:.64rem .8rem;vertical-align:top;border:0;border-bottom:1px solid #dfe9e5;background:transparent;color:inherit;overflow-wrap:anywhere}
+.plan th:first-child,.plan td:nth-child(2){white-space:nowrap;width:1%}.plan thead th{color:white;background:#103e40}
+.plan tr.part th{background:#dcece7;color:#125550;white-space:normal;padding:.85rem}
+.plan tbody th[scope]{font-variant-numeric:tabular-nums}.plan td:before{display:none}.plan .opdracht td:nth-child(2){color:#994408}.plan .quiz td:nth-child(2){color:#594076}.plan tr:target td{background:#fff1d2}
+.plan td:nth-child(4){color:#17665e;width:8rem}.plan a{font-weight:inherit;text-underline-offset:3px}
+@media(max-width:640px){table.plan{font-size:.8rem;line-height:1.45}.plan th,.plan td{padding:.52rem .28rem}.plan td:nth-child(4){width:4.7rem}}

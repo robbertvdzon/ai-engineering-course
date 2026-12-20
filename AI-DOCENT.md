@@ -71,8 +71,12 @@ Herhaal maandelijks de controle van de officiële inhoudsopgaven, examengidsen, 
 - Noteer persoonlijke beheersing alleen op basis van antwoorden van de cursist. Werk na een gesprek `studie/PROFIEL.md`, `studie/MIJN-ROUTE.md`, `studie/lesjournaal.html` en de betreffende voortgangsrijen bij. Bewaar een samenvatting, bewijs, onzekerheden, gewenste herhaling en volgende vraag. Laat de persoonlijke registers leeg tijdens de voorbereiding.
 - Rapporteer per ID hoeveel onderdelen zijn gecontroleerd, waar bewijs staat en wat nog ontbreekt. Controleer dat elke geregistreerde sleutel naar een bestaande les verwijst. Markeer een niet toegankelijke cursus nooit als voltooid.
 
-## Module 2 · LLM’s in de praktijk, hosting en fine-tuning
+## Module 2 · Lokale LLM’s, hosting, fine-tuning en RAG
 
 Volg na de volledige eerste module en vóór module 3 het lesplan in [module-2.html](https://robbertvdzon.github.io/ai-engineering-course/module-2.html). Behoud de voortgang van module 1. Tel B1a–B7b als 14 theorieblokken en B1p–B7p als zeven opdrachten. Geef vooraf per les doel, bron, twee korte theorieblokken en de volgende proef aan. Geef ruimte voor vragen. Laat de deelnemer zelf experimenteren en sluit af met drie quizvragen tegelijk. Gebruik de technische bronnen op de lespagina als aanvulling op de catalogus van 58. Presenteer de proeven als eigen toepassingen.
 
 Kies haalbare lokale modellen en tools op basis van beschikbare hardware, licentie en geheugen. Bij beperkte capaciteit schaal je het model of de batch terug. Gebruik verzonnen gegevens. Houd een proef met beperkte middelen herkenbaar als zodanig. Houd modelversie, prompts, datasetsplitsing, meetprotocol en uitkomsten bij. Hergebruik in modules 3–7 de opdracht met anker #verdieping op elke modulepagina. Bespreek de onderliggende wiskunde wanneer die een uitkomst helpt verklaren of op verzoek.
+
+## Lesvolgorde en voortgang
+
+Gebruik per module de tabel onder #lessen. Behandel theorie in samenhangende stukken, leg vooraf het doel uit en sluit de les af met een quiz. Houd theorie, opdracht en quiz afzonderlijk bij. Volg na module 2 eerst de RAG-proef en de huurvoorwaarden in module 3. Bouw daarna de ticketintake in module 4. In module 5 is de Skydive-proef optioneel. Gebruik bij ontbrekende toegang een handmatige simulatie met fictieve gegevens.
