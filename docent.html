@@ -1,7 +1,7 @@
 <!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zelfstudie met een AI-docent</title><link rel="stylesheet" href="style.css"></head><body id="top">
-<nav><a href="index.html">◒ AI Engineering in Practice</a><a href="index.html#modules">Modules</a><a href="duinlijn.html">Werkmap</a><a href="bedrijfscase.html">Testmatrix</a><a href="bronnen.html">Cursustabel</a><a href="docent.html">Zelfstudie</a></nav><main><header><small>Zelfstudie · Zes hoofdmodules + 1B · 58 bronnen</small><h1>Je eigen AI-docent</h1>
+<nav><a href="index.html">◒ AI Engineering in Practice</a><a href="index.html#modules">Modules</a><a href="duinlijn.html">Werkmap</a><a href="bedrijfscase.html">Testmatrix</a><a href="bronnen.html">Cursustabel</a><a href="docent.html">Zelfstudie</a></nav><main><header><small>Zelfstudie · Zeven modules · 58 bronnen</small><h1>Je eigen AI-docent</h1>
 <p>Geef je docent een eigen kennisbank, volg de lessen in je eigen tempo en bewaar je voortgang privé. Wil je direct oefenen? Je kunt ook zonder voorbereiding met de eerste les beginnen.</p>
-<div class="links"><a href="#voorbereiding">Naar de startopdracht ↓</a><a href="#start">Aan de slag</a><a href="#overzicht">58 bronnen</a><a href="#les">Les volgen</a></div></header><aside><h3>Na module 1 · Noordzee Verzekeringen</h3><p>Volg <a href="module-1b.html">B1–B7</a> vóór module 2. Houd de veertien theorieblokken en zeven opdrachten apart bij. Hergebruik het meetrapport in modules 2–6.</p></aside>
+<div class="links"><a href="#voorbereiding">Naar de startopdracht ↓</a><a href="#start">Aan de slag</a><a href="#overzicht">58 bronnen</a><a href="#les">Les volgen</a></div></header><aside><h3>Na module 1 · Noordzee Verzekeringen</h3><p>Volg <a href="module-2.html">B1–B7</a> vóór module 3. Houd de veertien theorieblokken en zeven opdrachten apart bij. Hergebruik het meetrapport in modules 3–7.</p></aside>
 <section id="start"><h2>Start met een eigen trainerrepo</h2>
 <article><ol><li>Maak een lege map <code>ai-trainer</code> buiten de openbare cursusmap.</li>
 <li>Open de map in een AI-assistent met internettoegang, Git en schrijfrechten. Kopieer de startopdracht hieronder en geef die aan de assistent.</li>
@@ -14,7 +14,7 @@
 <h2>Hoe de docent de kennisbank opbouwt</h2><details><summary>1. Bouw de trainerrepo op</summary><p>Werk in een lege map <code>ai-trainer</code> buiten de cursusrepo. Initialiseer daar een lokale Git-repo met <code>git init -b main</code> als die ontbreekt. Hervat een bestaande trainer via zijn README en registers. Stop bij een onbekende, gevulde map. Maak geen externe repository aan en publiceer niets.</p>
 <p>Gebruik <a href="https://robbertvdzon.github.io/ai-engineering-course/">de openbare cursus</a> als basis voor alle relatieve bronlinks in deze handleiding. Lees de <a href="docent/werklijst.csv">werklijst</a>, het <a href="docent/onderdelen.csv">onderdelenregister</a> en het <a href="docent/dossier.md">dossiersjabloon</a>. Stop de inventarisatie met een concrete melding als de werklijst ontbreekt. Verzin geen cursusgegevens.</p>
 <ul>
-<li><strong>Startpagina.</strong> Maak <code>README.md</code>, <code>index.html</code> en <code>style.css</code>. Link vanuit de startpagina naar de lokale kennisbank, voortgang, persoonlijke route en de zes hoofdmodules en module 1B (<code>module-1.html</code> t/m <code>module-6.html</code> op de cursuswebsite). Verwijs ook naar de openbare lessen, Duinlijn-opdrachten en cursustabel. Bewaar geen tweede versie van deze cursuspagina’s.</li>
+<li><strong>Startpagina.</strong> Maak <code>README.md</code>, <code>index.html</code> en <code>style.css</code>. Link vanuit de startpagina naar de lokale kennisbank, voortgang, persoonlijke route en de zeven modules (<code>module-1.html</code> t/m <code>module-7.html</code> op de cursuswebsite). Verwijs ook naar de openbare lessen, Duinlijn-opdrachten en cursustabel. Bewaar geen tweede versie van deze cursuspagina’s.</li>
 <li><strong>Registers.</strong> Maak <code>studie/controles/werklijst.csv</code> met één rij per bron-ID en <code>studie/controles/onderdelen.csv</code> met één rij per leereenheid. Gebruik de kolommen van de openbare voorbeelden, UTF-8 en een puntkomma als scheidingsteken. Lees bij hervatten de actuele openbare werklijst en verwerk verschillen op ID. Behoud bestaande statussen en bewijs. Een lege modulekolom betekent aanvullende stof. Werk ook deze bronnen af.</li>
 <li><strong>Dossiers.</strong> Maak <code>studie/CATALOGUS.md</code> en <code>studie/index.html</code> met links naar alle 58 dossiers in <code>studie/opleidingen/</code>. Maak bijvoorbeeld <code>T04.html</code> met de velden van het dossiersjabloon, de officiële URL, status en links naar de registers. Geef iedere eenheid een blijvende sleutel zoals T04-001. Verwijs bij overlap vanuit meerdere opleidingen naar dezelfde inhoud.</li>
 <li><strong>Docentmateriaal.</strong> Maak per toepasselijke bron een bestand met de bron-ID als naam, zoals <code>studie/examens/AI-901.md</code>. Gebruik onder <code>studie/</code> de mappen <code>examens/</code>, <code>koppeling/</code>, <code>controle/</code>, <code>kennisvragen/</code>, <code>verdieping/</code>, <code>oefeningen/</code>, <code>academie/</code> en <code>praktijk/</code>. Leg de werkwijze en de link naar deze instructies vast in <code>studie/DOCENT.md</code>.</li>
@@ -47,20 +47,20 @@
 <p>Herhaal maandelijks de controle van de officiële inhoudsopgaven, examengidsen, versies, toegang en prijzen. Zoek bij dezelfde aanbieders naar nieuwe relevante opleidingen. Noteer kandidaten met meerwaarde en overlap apart. Bewaar per ronde een gedateerd wijzigingsverslag, de laatste geslaagde controle en een lijst met te herzien lessen. Behoud eerdere notities en persoonlijke resultaten. Deze handleiding plant zelf geen automatische taak in.</p>
 </details><details><summary>7. Controleer de trainerrepo</summary>
 <ul>
-<li>Open <code>index.html</code>. Volg de route naar alle zes hoofdmodules en module-1b.html en controleer vanuit <code>studie/index.html</code> de 58 dossiers. Werk de HTML-overzichten bij wanneer je de registers wijzigt. De pagina’s zijn statisch.</li>
+<li>Open <code>index.html</code>. Volg de route naar alle zeven modules en controleer vanuit <code>studie/index.html</code> de 58 dossiers. Werk de HTML-overzichten bij wanneer je de registers wijzigt. De pagina’s zijn statisch.</li>
 <li>Houd de inhoudsopgave, URL’s, status en controledatum in <code>studie/CATALOGUS.md</code> en de twee CSV-registers gelijk. Bewaar per maand de broninventaris en een afzonderlijk wijzigingsrapport in <code>studie/controles/</code>.</li>
 <li>Gebruik per selectie de bestaande bestanden voor examendoelen, koppelingen, oefeningen en verdieping. Zet eigen oefenvragen met motivatie in de kennisbank. Maak zo nodig een nieuw bestand onder dezelfde ID. GH-300 en T08 delen <code>studie/GH-300-voortgang.md</code>.</li>
 <li>Noteer persoonlijke beheersing alleen op basis van antwoorden van de cursist. Werk na een gesprek <code>studie/PROFIEL.md</code>, <code>studie/MIJN-ROUTE.md</code>, <code>studie/lesjournaal.html</code> en de betreffende voortgangsrijen bij. Bewaar een samenvatting, bewijs, onzekerheden, gewenste herhaling en volgende vraag. Laat de persoonlijke registers leeg tijdens de voorbereiding.</li>
 <li>Rapporteer per ID hoeveel onderdelen zijn gecontroleerd, waar bewijs staat en wat nog ontbreekt. Controleer dat elke geregistreerde sleutel naar een bestaande les verwijst. Markeer een niet toegankelijke cursus nooit als voltooid.</li>
 </ul></details><div class="links"><a href="AI-DOCENT.md" download>Docentinstructies</a><a href="docent/werklijst.csv" download>Werklijst</a><a href="docent/onderdelen.csv" download>Onderdelenregister</a><a href="docent/dossier.md" download>Dossiersjabloon</a></div></section><section id="les"><h2>Les volgen</h2><p>De voorbereiding en je persoonlijke lessen hebben elk hun eigen voortgang. Geef je docent pas deze tweede opdracht als je zelf wilt beginnen.</p>
 <h2>Met een eigen AI-docent</h2><article><p>Geef je assistent de tekst van de les en alleen de bijbehorende oefengegevens. Laat de antwoorden en eindtest nog even weg. Gebruik bijvoorbeeld deze instructie.</p><blockquote>Geef mij in het Nederlands les aan de hand van deze opdracht. Vraag eerst naar mijn voorkennis. Bespreek één voorbeeld tegelijk en wacht op mijn redenering. Leg een begrip uit, laat mij het toepassen en geef feedback. Geef ruimte voor verdieping en keer daarna terug naar de klantvraag. Laat me zelf de oplossing ontwerpen. Vat aan het einde samen wat ik heb uitgelegd, welke punten nog onzeker zijn en met welke vraag ik verder kan.</blockquote></article>
-<h2>Zelfstandig oefenen</h2><article><p>Schrijf je voorspelling op voordat je het controleblad opent. Werk met lokale testgegevens en gesimuleerde diensten als je geen model of cloudomgeving hebt. Benoem wat je hebt gesimuleerd. Volg vanaf module 2 per thema dezelfde cyclus van voorspellen, testen en verbeteren.</p><p>Bewaar per opdracht je aannames, proefopstelling, resultaten en één open vraag. Toets het resultaat aan de klantcriteria. Externe opleidingen en certificeringen zijn optioneel en kunnen geld kosten.</p></article><div class="links"><a href="lessen-1.html">Begin bij les 1.1 →</a><a href="#overzicht">Zoek een cursus ↓</a></div></section><section id="overzicht"><h2>Alle 58 cursussen en bronnen</h2>
+<h2>Zelfstandig oefenen</h2><article><p>Schrijf je voorspelling op voordat je het controleblad opent. Werk met lokale testgegevens en gesimuleerde diensten als je geen model of cloudomgeving hebt. Benoem wat je hebt gesimuleerd. Volg vanaf module 3 per thema dezelfde cyclus van voorspellen, testen en verbeteren.</p><p>Bewaar per opdracht je aannames, proefopstelling, resultaten en één open vraag. Toets het resultaat aan de klantcriteria. Externe opleidingen en certificeringen zijn optioneel en kunnen geld kosten.</p></article><div class="links"><a href="lessen-1.html">Begin bij les 1.1 →</a><a href="#overzicht">Zoek een cursus ↓</a></div></section><section id="overzicht"><h2>Alle 58 cursussen en bronnen</h2>
 <p>29 bronnen horen bij de modules. De docent onderzoekt ook de 29 aanvullende selecties. De cursustitel opent de bron bij de aanbieder. Klik op een modulenummer voor de toepassing in de cursus. Bij sommige aanbieders vind je meerdere opleidingen achter dezelfde link.</p>
 <form id="filters" hidden>
 <label>Zoeken<input type="search" placeholder="Bijv. RAG, Copilot of SC-300" id="zoek"></label>
 <label>Vakgebied<select id="gebied"><option value="">Alle vakgebieden</option><option>AI gebruiken</option><option>AI-beheer</option><option>Softwareontwikkeling</option><option>Beveiliging</option><option>AI in applicaties</option><option>Privacy en wetgeving</option><option>Data en modellen</option><option>Ethiek en governance</option><option>Kwaliteit en evaluatie</option><option>Strategie en organisatie</option></select></label>
 <label>Aanbieder<select id="leverancier"><option value="">Alle aanbieders</option><option>AWS</option><option>Databricks</option><option>DeepLearning.AI</option><option>Google</option><option>Google Cloud</option><option>Hugging Face</option><option>IAPP</option><option>Microsoft</option><option>OpenAI</option><option>PECB</option><option>scikit-learn</option></select></label>
-<label>Leerroute<select id="module"><option value="">Alles</option><option value="route">In de leerroute</option><option value="1">Module 1</option><option value="2">Module 2</option><option value="3">Module 3</option><option value="4">Module 4</option><option value="5">Module 5</option><option value="6">Module 6</option><option value="extra">Aanvullend</option></select></label>
+<label>Leerroute<select id="module"><option value="">Alles</option><option value="route">In de leerroute</option><option value="1">Module 1</option><option value="2">Module 2</option><option value="3">Module 3</option><option value="4">Module 4</option><option value="5">Module 5</option><option value="6">Module 6</option><option value="7">Module 7</option><option value="extra">Aanvullend</option></select></label>
 <button type="reset">Wis filters</button></form>
 <p id="aantal" role="status">58 van 58 bronnen</p>
 <div class="tbl"><table id="catalogus" aria-label="Overzicht van cursussen en bronnen"><thead><tr><th scope="col">Code en aanbieder</th><th scope="col">Cursus en vakgebied</th><th scope="col">Wat leer je?</th><th scope="col">Modules</th></tr></thead>
@@ -78,15 +78,15 @@
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/data-analyst-associate/">Power BI Data Analyst Associate</a><span>AI gebruiken</span></td>
 <td data-label="Wat leer je?"><b>Inzichten delen met Power BI.</b> Power Query, relaties, DAX, visualisaties en toegang tot rapporten.</td><td data-label="Modules">Aanvullend</td></tr></tbody>
 <tbody id="v1">
-<tr id="AB-900" data-modules="5"><th scope="row">AB-900<span>Microsoft</span></th>
+<tr id="AB-900" data-modules="6"><th scope="row">AB-900<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/copilot-and-agent-administration-fundamentals/">Copilot and Agent Administration Fundamentals</a><span>AI-beheer</span></td>
-<td data-label="Wat leer je?"><b>Copilot en agents veilig introduceren.</b> Microsoft 365-beheer, rollen, gegevensbescherming, agentbeheer en gebruiksrapporten.</td><td data-label="Modules"><a class="chip" href="module-5.html#AB-900" aria-label="Module 5">5</a></td></tr>
-<tr id="T03" data-modules="5"><th scope="row">T03<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Copilot en agents veilig introduceren.</b> Microsoft 365-beheer, rollen, gegevensbescherming, agentbeheer en gebruiksrapporten.</td><td data-label="Modules"><a class="chip" href="module-6.html#AB-900" aria-label="Module 6">6</a></td></tr>
+<tr id="T03" data-modules="6"><th scope="row">T03<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/training/paths/prepare-your-organization-microsoft-365-copilot/">Prepare your organization for Microsoft 365 Copilot</a><span>AI-beheer</span></td>
-<td data-label="Wat leer je?"><b>Een organisatie op Copilot voorbereiden.</b> SharePoint-rechten, vindbaarheid, bescherming, licentietoewijzing en introductie.</td><td data-label="Modules"><a class="chip" href="module-5.html#T03" aria-label="Module 5">5</a></td></tr>
-<tr id="AB-650" data-modules="5"><th scope="row">AB-650<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Een organisatie op Copilot voorbereiden.</b> SharePoint-rechten, vindbaarheid, bescherming, licentietoewijzing en introductie.</td><td data-label="Modules"><a class="chip" href="module-6.html#T03" aria-label="Module 6">6</a></td></tr>
+<tr id="AB-650" data-modules="6"><th scope="row">AB-650<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/exams/ab-650/">Microsoft 365 en AI Services Administrator</a><span>AI-beheer</span></td>
-<td data-label="Wat leer je?"><b>Microsoft 365 en AI-diensten beheren.</b> Tenantinstellingen, identiteiten, dienstbeheer, toegang en toezicht op AI-functies.</td><td data-label="Modules"><a class="chip" href="module-5.html#AB-650" aria-label="Module 5">5</a></td></tr>
+<td data-label="Wat leer je?"><b>Microsoft 365 en AI-diensten beheren.</b> Tenantinstellingen, identiteiten, dienstbeheer, toegang en toezicht op AI-functies.</td><td data-label="Modules"><a class="chip" href="module-6.html#AB-650" aria-label="Module 6">6</a></td></tr>
 <tr id="AZ-900" data-modules=""><th scope="row">AZ-900<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/exams/az-900/">Azure Fundamentals</a><span>AI-beheer</span></td>
 <td data-label="Wat leer je?"><b>Cloudarchitectuur en Azure-basis.</b> Cloudmodellen, rekenkracht, opslag, netwerken, prijsbeheer en governance.</td><td data-label="Modules">Aanvullend</td></tr>
@@ -100,24 +100,24 @@
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/m365-collaboration-communications-systems-engineer/">Collaboration Communications Systems Engineer Associate</a><span>AI-beheer</span></td>
 <td data-label="Wat leer je?"><b>Telefonie en vergaderruimtes inrichten.</b> Teams Phone, netwerkcapaciteit, spraakroutering en vergaderruimtes.</td><td data-label="Modules">Aanvullend</td></tr></tbody>
 <tbody id="v2">
-<tr id="T08" data-modules="2"><th scope="row">T08<span>Microsoft</span></th>
+<tr id="T08" data-modules="3"><th scope="row">T08<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/en-us/training/modules/code-reviews-pull-requests-github-copilot/">Leveling Up Code Reviews and Pull Requests with GitHub Copilot</a><span>Softwareontwikkeling</span></td>
-<td data-label="Wat leer je?"><b>Een tweede blik op pull requests.</b> Reviewinstructies, wijzigingen samenvatten, Copilot-feedback controleren en code verbeteren.</td><td data-label="Modules"><a class="chip" href="module-2.html#T08" aria-label="Module 2">2</a></td></tr>
-<tr id="GH-300" data-modules="2,5"><th scope="row">GH-300<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Een tweede blik op pull requests.</b> Reviewinstructies, wijzigingen samenvatten, Copilot-feedback controleren en code verbeteren.</td><td data-label="Modules"><a class="chip" href="module-3.html#T08" aria-label="Module 3">3</a></td></tr>
+<tr id="GH-300" data-modules="3,6"><th scope="row">GH-300<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/github-copilot/">GitHub Copilot</a><span>Softwareontwikkeling</span></td>
-<td data-label="Wat leer je?"><b>Copilot verantwoord inzetten in een team.</b> Prompttechnieken, codegeneratie, tests, reviews, beheer en verantwoord gebruik.</td><td data-label="Modules"><a class="chip" href="module-2.html#GH-300" aria-label="Module 2">2</a><a class="chip" href="module-5.html#GH-300" aria-label="Module 5">5</a></td></tr>
-<tr id="K009" data-modules="2"><th scope="row">K009<span>OpenAI</span></th>
+<td data-label="Wat leer je?"><b>Copilot verantwoord inzetten in een team.</b> Prompttechnieken, codegeneratie, tests, reviews, beheer en verantwoord gebruik.</td><td data-label="Modules"><a class="chip" href="module-3.html#GH-300" aria-label="Module 3">3</a><a class="chip" href="module-6.html#GH-300" aria-label="Module 6">6</a></td></tr>
+<tr id="K009" data-modules="3"><th scope="row">K009<span>OpenAI</span></th>
 <td data-label="Cursus"><a href="https://help.openai.com/en/articles/20001270-openai-academy-courses">Codex</a><span>Softwareontwikkeling</span></td>
-<td data-label="Wat leer je?"><b>Ontwikkeltaken verdelen met Codex.</b> Repositorycontext, projectinstructies, parallelle taken, tests en review van wijzigingen.</td><td data-label="Modules"><a class="chip" href="module-2.html#K009" aria-label="Module 2">2</a></td></tr>
-<tr id="T01" data-modules="2,4"><th scope="row">T01<span>DeepLearning.AI</span></th>
+<td data-label="Wat leer je?"><b>Ontwikkeltaken verdelen met Codex.</b> Repositorycontext, projectinstructies, parallelle taken, tests en review van wijzigingen.</td><td data-label="Modules"><a class="chip" href="module-3.html#K009" aria-label="Module 3">3</a></td></tr>
+<tr id="T01" data-modules="3,5"><th scope="row">T01<span>DeepLearning.AI</span></th>
 <td data-label="Cursus"><a href="https://www.deeplearning.ai/courses/claude-code-a-highly-agentic-coding-assistant">Claude Code: A Highly Agentic Coding Assistant</a><span>Softwareontwikkeling</span></td>
-<td data-label="Wat leer je?"><b>Een codeagent gericht laten werken.</b> Projectcontext, plannen, tools, wijzigingen aan meerdere bestanden en testfeedback.</td><td data-label="Modules"><a class="chip" href="module-2.html#T01" aria-label="Module 2">2</a><a class="chip" href="module-4.html#T01" aria-label="Module 4">4</a></td></tr>
-<tr id="GH-600" data-modules="2,4"><th scope="row">GH-600<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Een codeagent gericht laten werken.</b> Projectcontext, plannen, tools, wijzigingen aan meerdere bestanden en testfeedback.</td><td data-label="Modules"><a class="chip" href="module-3.html#T01" aria-label="Module 3">3</a><a class="chip" href="module-5.html#T01" aria-label="Module 5">5</a></td></tr>
+<tr id="GH-600" data-modules="3,5"><th scope="row">GH-600<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/agentic-ai-developer/">Agentic AI Developer</a><span>Softwareontwikkeling</span></td>
-<td data-label="Wat leer je?"><b>Zelfstandig werkende ontwikkelagents bouwen.</b> Toolgebruik, context, afbakening, toegangscontrole, evaluatie en integratie in ontwikkelprocessen.</td><td data-label="Modules"><a class="chip" href="module-2.html#GH-600" aria-label="Module 2">2</a><a class="chip" href="module-4.html#GH-600" aria-label="Module 4">4</a></td></tr>
-<tr id="AZ-401" data-modules="2,6"><th scope="row">AZ-401<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Zelfstandig werkende ontwikkelagents bouwen.</b> Toolgebruik, context, afbakening, toegangscontrole, evaluatie en integratie in ontwikkelprocessen.</td><td data-label="Modules"><a class="chip" href="module-3.html#GH-600" aria-label="Module 3">3</a><a class="chip" href="module-5.html#GH-600" aria-label="Module 5">5</a></td></tr>
+<tr id="AZ-401" data-modules="3,7"><th scope="row">AZ-401<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/agentic-devops-engineer-expert/">Agentic DevOps Engineer Expert · bèta</a><span>Softwareontwikkeling</span></td>
-<td data-label="Wat leer je?"><b>Agentgebruik in DevOps organiseren.</b> Bronbeheer, CI/CD, kwaliteitscontroles, geautomatiseerde vrijgave en observatie.</td><td data-label="Modules"><a class="chip" href="module-2.html#AZ-401" aria-label="Module 2">2</a><a class="chip" href="module-6.html#AZ-401" aria-label="Module 6">6</a></td></tr>
+<td data-label="Wat leer je?"><b>Agentgebruik in DevOps organiseren.</b> Bronbeheer, CI/CD, kwaliteitscontroles, geautomatiseerde vrijgave en observatie.</td><td data-label="Modules"><a class="chip" href="module-3.html#AZ-401" aria-label="Module 3">3</a><a class="chip" href="module-7.html#AZ-401" aria-label="Module 7">7</a></td></tr>
 <tr id="GH-900" data-modules=""><th scope="row">GH-900<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/github-foundations/">GitHub Foundations</a><span>Softwareontwikkeling</span></td>
 <td data-label="Wat leer je?"><b>Samenwerken in GitHub.</b> Git, repositories, issues, branches, pull requests en basisbeveiliging.</td><td data-label="Modules">Aanvullend</td></tr>
@@ -131,15 +131,15 @@
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/d365-business-central-developer-associate/">Dynamics 365 Business Central Developer Associate</a><span>Softwareontwikkeling</span></td>
 <td data-label="Wat leer je?"><b>Extensies voor Business Central maken.</b> AL, objecten, events, API-integraties, testautomatisering en deployment.</td><td data-label="Modules">Aanvullend</td></tr></tbody>
 <tbody id="v3">
-<tr id="SC-900" data-modules="5"><th scope="row">SC-900<span>Microsoft</span></th>
+<tr id="SC-900" data-modules="6"><th scope="row">SC-900<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/exams/sc-900/">Security, Compliance and Identity Fundamentals</a><span>Beveiliging</span></td>
-<td data-label="Wat leer je?"><b>De basis van identiteit en compliance.</b> Zero Trust, Entra, dreigingsbescherming, Purview en compliancebegrippen.</td><td data-label="Modules"><a class="chip" href="module-5.html#SC-900" aria-label="Module 5">5</a></td></tr>
-<tr id="SC-300" data-modules="5"><th scope="row">SC-300<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>De basis van identiteit en compliance.</b> Zero Trust, Entra, dreigingsbescherming, Purview en compliancebegrippen.</td><td data-label="Modules"><a class="chip" href="module-6.html#SC-900" aria-label="Module 6">6</a></td></tr>
+<tr id="SC-300" data-modules="6"><th scope="row">SC-300<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/exams/sc-300/">Identity and Access Administrator</a><span>Beveiliging</span></td>
-<td data-label="Wat leer je?"><b>Toegang en identiteiten beheren.</b> Entra ID, authenticatie, voorwaardelijke toegang, workload identities en toegangsreviews.</td><td data-label="Modules"><a class="chip" href="module-5.html#SC-300" aria-label="Module 5">5</a></td></tr>
-<tr id="SC-500" data-modules="5,6"><th scope="row">SC-500<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Toegang en identiteiten beheren.</b> Entra ID, authenticatie, voorwaardelijke toegang, workload identities en toegangsreviews.</td><td data-label="Modules"><a class="chip" href="module-6.html#SC-300" aria-label="Module 6">6</a></td></tr>
+<tr id="SC-500" data-modules="6,7"><th scope="row">SC-500<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/cloud-and-ai-security-engineer-associate/">Cloud and AI Security Engineer Associate</a><span>Beveiliging</span></td>
-<td data-label="Wat leer je?"><b>Cloud- en AI-workloads beveiligen.</b> Identiteiten, opslag, netwerk, compute, beveiligingsstatus en toezicht.</td><td data-label="Modules"><a class="chip" href="module-5.html#SC-500" aria-label="Module 5">5</a><a class="chip" href="module-6.html#SC-500" aria-label="Module 6">6</a></td></tr>
+<td data-label="Wat leer je?"><b>Cloud- en AI-workloads beveiligen.</b> Identiteiten, opslag, netwerk, compute, beveiligingsstatus en toezicht.</td><td data-label="Modules"><a class="chip" href="module-6.html#SC-500" aria-label="Module 6">6</a><a class="chip" href="module-7.html#SC-500" aria-label="Module 7">7</a></td></tr>
 <tr id="SC-200" data-modules=""><th scope="row">SC-200<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/security-operations-analyst/">Security Operations Analyst Associate</a><span>Beveiliging</span></td>
 <td data-label="Wat leer je?"><b>Beveiligingsincidenten onderzoeken.</b> Sentinel, Defender, loganalyse, detectieregels en incidentrespons.</td><td data-label="Modules">Aanvullend</td></tr>
@@ -147,30 +147,30 @@
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/cybersecurity-architect-expert/">Cybersecurity Architect Expert</a><span>Beveiliging</span></td>
 <td data-label="Wat leer je?"><b>Een brede beveiligingsarchitectuur ontwerpen.</b> Zero Trust, hybride infrastructuur, beveiligingsoperaties en gegevensbescherming.</td><td data-label="Modules">Aanvullend</td></tr></tbody>
 <tbody id="v4">
-<tr id="T07" data-modules="3"><th scope="row">T07<span>Hugging Face</span></th>
+<tr id="T07" data-modules="4"><th scope="row">T07<span>Hugging Face</span></th>
 <td data-label="Cursus"><a href="https://huggingface.co/learn/llm-course/chapter5/6">Semantic search with FAISS</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>Zoeken op betekenis in een collectie.</b> Embeddings genereren, een FAISS-index bouwen en dichtstbijzijnde resultaten inspecteren.</td><td data-label="Modules"><a class="chip" href="module-3.html#T07" aria-label="Module 3">3</a></td></tr>
-<tr id="T06" data-modules="4"><th scope="row">T06<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Zoeken op betekenis in een collectie.</b> Embeddings genereren, een FAISS-index bouwen en dichtstbijzijnde resultaten inspecteren.</td><td data-label="Modules"><a class="chip" href="module-4.html#T07" aria-label="Module 4">4</a></td></tr>
+<tr id="T06" data-modules="5"><th scope="row">T06<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/en-us/training/modules/build-approval-flows/">Build approval flows with Power Automate</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>Een goedkeuringsproces automatiseren.</b> Goedkeuringsverzoeken, bedrijfsprocesstromen, voorwaarden en vertakkingen.</td><td data-label="Modules"><a class="chip" href="module-4.html#T06" aria-label="Module 4">4</a></td></tr>
-<tr id="K002" data-modules="3,4"><th scope="row">K002<span>OpenAI</span></th>
+<td data-label="Wat leer je?"><b>Een goedkeuringsproces automatiseren.</b> Goedkeuringsverzoeken, bedrijfsprocesstromen, voorwaarden en vertakkingen.</td><td data-label="Modules"><a class="chip" href="module-5.html#T06" aria-label="Module 5">5</a></td></tr>
+<tr id="K002" data-modules="2,4,5"><th scope="row">K002<span>OpenAI</span></th>
 <td data-label="Cursus"><a href="https://help.openai.com/en/articles/20001270-openai-academy-courses">API</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>AI in een eigen toepassing integreren.</b> API-aanroepen, context, gestructureerde uitvoer, tools en evaluatie.</td><td data-label="Modules"><a class="chip" href="module-3.html#K002" aria-label="Module 3">3</a><a class="chip" href="module-4.html#K002" aria-label="Module 4">4</a></td></tr>
-<tr id="AI-103" data-modules="3,4"><th scope="row">AI-103<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>AI in een eigen toepassing integreren.</b> API-aanroepen, context, gestructureerde uitvoer, tools en evaluatie.</td><td data-label="Modules"><a class="chip" href="module-2.html#K002" aria-label="Module 2">2</a><a class="chip" href="module-4.html#K002" aria-label="Module 4">4</a><a class="chip" href="module-5.html#K002" aria-label="Module 5">5</a></td></tr>
+<tr id="AI-103" data-modules="4,5"><th scope="row">AI-103<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/">Azure AI Apps and Agents Developer</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>AI-apps en agents in Azure bouwen.</b> Modelkeuze, RAG, agents, beeld, taal en documentextractie.</td><td data-label="Modules"><a class="chip" href="module-3.html#AI-103" aria-label="Module 3">3</a><a class="chip" href="module-4.html#AI-103" aria-label="Module 4">4</a></td></tr>
-<tr id="K012" data-modules="3,6"><th scope="row">K012<span>Databricks</span></th>
+<td data-label="Wat leer je?"><b>AI-apps en agents in Azure bouwen.</b> Modelkeuze, RAG, agents, beeld, taal en documentextractie.</td><td data-label="Modules"><a class="chip" href="module-4.html#AI-103" aria-label="Module 4">4</a><a class="chip" href="module-5.html#AI-103" aria-label="Module 5">5</a></td></tr>
+<tr id="K012" data-modules="4,7"><th scope="row">K012<span>Databricks</span></th>
 <td data-label="Cursus"><a href="https://www.databricks.com/learn/certification/genai-engineer-associate">Generative AI Engineer Associate</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>Generatieve toepassingen op Databricks.</b> Documenten voorbereiden, vector search, RAG, model serving, evaluatie en governance.</td><td data-label="Modules"><a class="chip" href="module-3.html#K012" aria-label="Module 3">3</a><a class="chip" href="module-6.html#K012" aria-label="Module 6">6</a></td></tr>
-<tr id="K011" data-modules="4"><th scope="row">K011<span>Hugging Face</span></th>
+<td data-label="Wat leer je?"><b>Generatieve toepassingen op Databricks.</b> Documenten voorbereiden, vector search, RAG, model serving, evaluatie en governance.</td><td data-label="Modules"><a class="chip" href="module-4.html#K012" aria-label="Module 4">4</a><a class="chip" href="module-7.html#K012" aria-label="Module 7">7</a></td></tr>
+<tr id="K011" data-modules="5"><th scope="row">K011<span>Hugging Face</span></th>
 <td data-label="Cursus"><a href="https://huggingface.co/learn/agents-course/en/unit0/introduction">AI Agents Course</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>Open modellen en agentframeworks verkennen.</b> Tools, acties en observaties, agentframeworks, retrieval en een eindopdracht.</td><td data-label="Modules"><a class="chip" href="module-4.html#K011" aria-label="Module 4">4</a></td></tr>
-<tr id="APL-6006" data-modules="4"><th scope="row">APL-6006<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Open modellen en agentframeworks verkennen.</b> Tools, acties en observaties, agentframeworks, retrieval en een eindopdracht.</td><td data-label="Modules"><a class="chip" href="module-5.html#K011" aria-label="Module 5">5</a></td></tr>
+<tr id="APL-6006" data-modules="5"><th scope="row">APL-6006<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/en-us/credentials/applied-skills/build-an-agent-in-microsoft-copilot-studio/">Build an agent in Microsoft Copilot Studio</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>Een werkende Copilot Studio-agent opleveren.</b> Onderwerpen, kennisbronnen, acties en testen in een praktijkomgeving.</td><td data-label="Modules"><a class="chip" href="module-4.html#APL-6006" aria-label="Module 4">4</a></td></tr>
-<tr id="AB-620" data-modules="4,5"><th scope="row">AB-620<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Een werkende Copilot Studio-agent opleveren.</b> Onderwerpen, kennisbronnen, acties en testen in een praktijkomgeving.</td><td data-label="Modules"><a class="chip" href="module-5.html#APL-6006" aria-label="Module 5">5</a></td></tr>
+<tr id="AB-620" data-modules="5,6"><th scope="row">AB-620<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/ai-agent-builder-associate/">AI Agent Builder Associate</a><span>AI in applicaties</span></td>
-<td data-label="Wat leer je?"><b>Agents voor bedrijfsprocessen inrichten.</b> Copilot Studio, agentinstructies, tools, kennisbronnen, beveiliging en publicatie.</td><td data-label="Modules"><a class="chip" href="module-4.html#AB-620" aria-label="Module 4">4</a><a class="chip" href="module-5.html#AB-620" aria-label="Module 5">5</a></td></tr>
+<td data-label="Wat leer je?"><b>Agents voor bedrijfsprocessen inrichten.</b> Copilot Studio, agentinstructies, tools, kennisbronnen, beveiliging en publicatie.</td><td data-label="Modules"><a class="chip" href="module-5.html#AB-620" aria-label="Module 5">5</a><a class="chip" href="module-6.html#AB-620" aria-label="Module 6">6</a></td></tr>
 <tr id="DP-800" data-modules=""><th scope="row">DP-800<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/developing-ai-enabled-database-solutions/">SQL AI Developer Associate</a><span>AI in applicaties</span></td>
 <td data-label="Wat leer je?"><b>AI in SQL-oplossingen integreren.</b> Databasemodellering, indexen, autorisatie, SQL-prestaties en vectorzoekfuncties.</td><td data-label="Modules">Aanvullend</td></tr>
@@ -190,13 +190,13 @@
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/supply-chain-management-ai-consultant-associate/">Supply Chain Management AI Consultant Associate · bèta</a><span>AI in applicaties</span></td>
 <td data-label="Wat leer je?"><b>AI toepassen op logistieke processen.</b> Productgegevens, vraagplanning, inkoop, voorraad, magazijnen en leveringen.</td><td data-label="Modules">Aanvullend</td></tr></tbody>
 <tbody id="v5">
-<tr id="K029" data-modules="5,6"><th scope="row">K029<span>IAPP</span></th>
+<tr id="K029" data-modules="6,7"><th scope="row">K029<span>IAPP</span></th>
 <td data-label="Cursus"><a href="https://store.iapp.org/aigp-exam/">AIGP</a><span>Privacy en wetgeving</span></td>
-<td data-label="Wat leer je?"><b>AI-risico’s en regelgeving beoordelen.</b> AI-levenscyclus, impact, toezicht, internationale regelgeving en risicobeheersing.</td><td data-label="Modules"><a class="chip" href="module-5.html#K029" aria-label="Module 5">5</a><a class="chip" href="module-6.html#K029" aria-label="Module 6">6</a></td></tr></tbody>
+<td data-label="Wat leer je?"><b>AI-risico’s en regelgeving beoordelen.</b> AI-levenscyclus, impact, toezicht, internationale regelgeving en risicobeheersing.</td><td data-label="Modules"><a class="chip" href="module-6.html#K029" aria-label="Module 6">6</a><a class="chip" href="module-7.html#K029" aria-label="Module 7">7</a></td></tr></tbody>
 <tbody id="v6">
-<tr id="T04" data-modules="1"><th scope="row">T04<span>Google</span></th>
+<tr id="T04" data-modules="1,2"><th scope="row">T04<span>Google</span></th>
 <td data-label="Cursus"><a href="https://developers.google.com/machine-learning/crash-course/exercises">Machine Learning Crash Course</a><span>Data en modellen</span></td>
-<td data-label="Wat leer je?"><b>Een voorspellend model leren beoordelen.</b> Regressie, classificatie, trainingssets, foutmaten, generalisatie en neurale netwerken.</td><td data-label="Modules"><a class="chip" href="module-1.html#T04" aria-label="Module 1">1</a></td></tr>
+<td data-label="Wat leer je?"><b>Een voorspellend model leren beoordelen.</b> Regressie, classificatie, trainingssets, foutmaten, generalisatie en neurale netwerken.</td><td data-label="Modules"><a class="chip" href="module-1.html#T04" aria-label="Module 1">1</a><a class="chip" href="module-2.html#T04" aria-label="Module 2">2</a></td></tr>
 <tr id="AI-901" data-modules="1"><th scope="row">AI-901<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/exams/ai-901/">Azure AI Fundamentals</a><span>Data en modellen</span></td>
 <td data-label="Wat leer je?"><b>Een AI-dienst bij een taak kiezen.</b> Machine learning, generatieve AI, agents, visie, taal en verantwoord gebruik.</td><td data-label="Modules"><a class="chip" href="module-1.html#AI-901" aria-label="Module 1">1</a></td></tr>
@@ -216,26 +216,26 @@
 <td data-label="Cursus"><a href="https://cloud.google.com/learn/certification/machine-learning-engineer">Professional ML Engineer</a><span>Data en modellen</span></td>
 <td data-label="Wat leer je?"><b>Modellen op Google Cloud implementeren.</b> Vertex AI, trainingspijplijnen, opschaling, model serving en monitoring.</td><td data-label="Modules">Aanvullend</td></tr></tbody>
 <tbody id="v7">
-<tr id="K030" data-modules="6"><th scope="row">K030<span>PECB</span></th>
+<tr id="K030" data-modules="7"><th scope="row">K030<span>PECB</span></th>
 <td data-label="Cursus"><a href="https://pecb.com/en/education-and-certification-for-individuals/iso-iec-42001/iso-iec-42001-lead-implementer">ISO/IEC 42001 Lead Implementer</a><span>Ethiek en governance</span></td>
-<td data-label="Wat leer je?"><b>Een AI-managementsysteem invoeren.</b> ISO 42001, scope, beleid, risicoanalyse, maatregelen, interne audit en verbetering.</td><td data-label="Modules"><a class="chip" href="module-6.html#K030" aria-label="Module 6">6</a></td></tr></tbody>
+<td data-label="Wat leer je?"><b>Een AI-managementsysteem invoeren.</b> ISO 42001, scope, beleid, risicoanalyse, maatregelen, interne audit en verbetering.</td><td data-label="Modules"><a class="chip" href="module-7.html#K030" aria-label="Module 7">7</a></td></tr></tbody>
 <tbody id="v8">
-<tr id="T02" data-modules="3"><th scope="row">T02<span>DeepLearning.AI</span></th>
+<tr id="T02" data-modules="4"><th scope="row">T02<span>DeepLearning.AI</span></th>
 <td data-label="Cursus"><a href="https://www.deeplearning.ai/courses/building-evaluating-advanced-rag">Building and Evaluating Advanced RAG</a><span>Kwaliteit en evaluatie</span></td>
-<td data-label="Wat leer je?"><b>Fouten in RAG verklaren en meten.</b> Zinsvensters, automatisch samenvoegen, reranking, contextrelevantie, antwoordrelevantie en onderbouwing.</td><td data-label="Modules"><a class="chip" href="module-3.html#T02" aria-label="Module 3">3</a></td></tr>
-<tr id="K014" data-modules="4,6"><th scope="row">K014<span>DeepLearning.AI</span></th>
+<td data-label="Wat leer je?"><b>Fouten in RAG verklaren en meten.</b> Zinsvensters, automatisch samenvoegen, reranking, contextrelevantie, antwoordrelevantie en onderbouwing.</td><td data-label="Modules"><a class="chip" href="module-4.html#T02" aria-label="Module 4">4</a></td></tr>
+<tr id="K014" data-modules="5,7"><th scope="row">K014<span>DeepLearning.AI</span></th>
 <td data-label="Cursus"><a href="https://www.deeplearning.ai/courses/agentic-ai">Agentic AI</a><span>Kwaliteit en evaluatie</span></td>
-<td data-label="Wat leer je?"><b>Agentprestaties per stap verbeteren.</b> Reflectie, planning, toolgebruik, samenwerking, evaluatie en kostenmetingen.</td><td data-label="Modules"><a class="chip" href="module-4.html#K014" aria-label="Module 4">4</a><a class="chip" href="module-6.html#K014" aria-label="Module 6">6</a></td></tr>
-<tr id="AI-300" data-modules="3,6"><th scope="row">AI-300<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Agentprestaties per stap verbeteren.</b> Reflectie, planning, toolgebruik, samenwerking, evaluatie en kostenmetingen.</td><td data-label="Modules"><a class="chip" href="module-5.html#K014" aria-label="Module 5">5</a><a class="chip" href="module-7.html#K014" aria-label="Module 7">7</a></td></tr>
+<tr id="AI-300" data-modules="4,7"><th scope="row">AI-300<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-300/">Machine Learning Operations Engineer</a><span>Kwaliteit en evaluatie</span></td>
-<td data-label="Wat leer je?"><b>Modelversies en kwaliteit beheersen.</b> MLOps, GenAIOps, modelregistratie, CI/CD, evaluatie, tracing en optimalisatie.</td><td data-label="Modules"><a class="chip" href="module-3.html#AI-300" aria-label="Module 3">3</a><a class="chip" href="module-6.html#AI-300" aria-label="Module 6">6</a></td></tr></tbody>
+<td data-label="Wat leer je?"><b>Modelversies en kwaliteit beheersen.</b> MLOps, GenAIOps, modelregistratie, CI/CD, evaluatie, tracing en optimalisatie.</td><td data-label="Modules"><a class="chip" href="module-4.html#AI-300" aria-label="Module 4">4</a><a class="chip" href="module-7.html#AI-300" aria-label="Module 7">7</a></td></tr></tbody>
 <tbody id="v9">
-<tr id="AB-100" data-modules="4,6"><th scope="row">AB-100<span>Microsoft</span></th>
+<tr id="AB-100" data-modules="5,7"><th scope="row">AB-100<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/">Agentic AI Business Solutions Architect Expert</a><span>Strategie en organisatie</span></td>
-<td data-label="Wat leer je?"><b>Bedrijfsarchitectuur voor agents ontwerpen.</b> Proceskeuze, architectuur, integratie, governance, implementatie en waarde.</td><td data-label="Modules"><a class="chip" href="module-4.html#AB-100" aria-label="Module 4">4</a><a class="chip" href="module-6.html#AB-100" aria-label="Module 6">6</a></td></tr>
-<tr id="AB-731" data-modules="6"><th scope="row">AB-731<span>Microsoft</span></th>
+<td data-label="Wat leer je?"><b>Bedrijfsarchitectuur voor agents ontwerpen.</b> Proceskeuze, architectuur, integratie, governance, implementatie en waarde.</td><td data-label="Modules"><a class="chip" href="module-5.html#AB-100" aria-label="Module 5">5</a><a class="chip" href="module-7.html#AB-100" aria-label="Module 7">7</a></td></tr>
+<tr id="AB-731" data-modules="7"><th scope="row">AB-731<span>Microsoft</span></th>
 <td data-label="Cursus"><a href="https://learn.microsoft.com/nl-nl/credentials/certifications/ai-transformation-leader/">AI Transformation Leader</a><span>Strategie en organisatie</span></td>
-<td data-label="Wat leer je?"><b>AI-investeringen en adoptie sturen.</b> Strategie, businesscases, verandertrajecten, meetpunten en risicobesluiten.</td><td data-label="Modules"><a class="chip" href="module-6.html#AB-731" aria-label="Module 6">6</a></td></tr>
+<td data-label="Wat leer je?"><b>AI-investeringen en adoptie sturen.</b> Strategie, businesscases, verandertrajecten, meetpunten en risicobesluiten.</td><td data-label="Modules"><a class="chip" href="module-7.html#AB-731" aria-label="Module 7">7</a></td></tr>
 <tr id="K010" data-modules=""><th scope="row">K010<span>Google Cloud</span></th>
 <td data-label="Cursus"><a href="https://cloud.google.com/learn/certification/generative-ai-leader">Generative AI Leader</a><span>Strategie en organisatie</span></td>
 <td data-label="Wat leer je?"><b>Generatieve AI strategisch inzetten.</b> Use-cases, Google Cloud-diensten, adoptie, risico’s en bedrijfswaarde.</td><td data-label="Modules">Aanvullend</td></tr>

@@ -1,6 +1,6 @@
 Module 1 · Begin met ontwikkeling.csv en vergelijking.csv. Open controle-ontwikkeling.csv pas na de eerste meting. Bewaar eindtest.csv voor les 1.5 en controle-eindtest.csv tot alle voorspellingen vaststaan. De volledige bestanden berichten.csv en referentie.csv bevatten ook de eindvragen en antwoorden.
 
-Duinlijn is fictief. Gebruik berichten.csv voor modules 1 en 2. Indexeer voor de RAG-proef alleen D01.txt t/m D08.txt. Een servicedeskmedewerker mag alleen actuele stukken voor de groep servicedesk zien. D06 mag uitsluitend naar directie. Gebruik vragen.csv als invoer en meetblad.csv voor de scores. Bewaar referentie.csv apart tot na de proef.
+Duinlijn is fictief. Gebruik berichten.csv voor modules 1 en 3. Indexeer voor de RAG-proef alleen D01.txt t/m D08.txt. Een servicedeskmedewerker mag alleen actuele stukken voor de groep servicedesk zien. D06 mag uitsluitend naar directie. Gebruik vragen.csv als invoer en meetblad.csv voor de scores. Bewaar referentie.csv apart tot na de proef.
 
 Voorbeeldinstructie voor het model
 Gebruik uitsluitend de meegegeven passages. Beantwoord de vraag in gewone taal. Vermeld per feit de bron-ID en paragraaf. Als de passages onvoldoende bewijs bevatten, zeg dan dat je dit niet kunt vaststellen en verwijs naar een medewerker.
