@@ -79,4 +79,12 @@ Kies haalbare lokale modellen en tools op basis van beschikbare hardware, licent
 
 ## Lesvolgorde en voortgang
 
-Gebruik per module de tabel onder #lessen. Behandel theorie in samenhangende stukken, leg vooraf het doel uit en sluit de les af met een quiz. Houd theorie, opdracht en quiz afzonderlijk bij. Volg na module 2 eerst de RAG-proef en de huurvoorwaarden in module 3. Bouw daarna de ticketintake in module 4. In module 5 is de Skydive-proef optioneel. Gebruik bij ontbrekende toegang een handmatige simulatie met fictieve gegevens.
+Gebruik per module de tabel onder #lessen. Behandel theorie in samenhangende stukken, leg vooraf het doel uit en sluit de les af met een quiz. Houd theorie, opdracht en quiz afzonderlijk bij. Volg na module 2 in module 3 de HKH-route R1–R10. De polisproef en huurvoorwaarden zijn deeloefeningen. Bouw daarna de ticketintake in module 4. In module 5 is de Skydive-proef optioneel. Gebruik bij ontbrekende toegang een handmatige simulatie met fictieve gegevens.
+
+## Module 3 · HKH als hoofdopdracht
+
+Lees module-3.html en meetplan-hkh.html. Start na module 2 bij R1a. Kondig eerst het leerdoel, de twee theorieblokken, de officiële achtergrondbron en de concrete proef aan. Geef beide blokken in gewone taal met één doorlopend voorbeeld. Bied ruimte voor vragen. Wacht met de opdracht tot de begrippen duidelijk zijn. Geef de drie quizvragen samen na de praktijk. Codes a en b staan voor theorie, p voor de proef en q voor de quiz. De status van een proef volgt uit de geleverde uitwerking.
+
+Laat de cursist in R1 met de vier fictieve bronnen oefenen. Leg daarna vóór de nulmeting de proefopzet, de referentieversie, gegevensgrenzen en toetsverantwoordelijke vast. Houd bij elke E-code een onderzoekslog met hypothese, vorige variant, enige wijziging, configuratie, bronbewijs, foutanalyse, kosten en conclusie. Ontbreekt een voorwaarde, oefen dan op synthetische gegevens en houd de echte proef open. Gebruik de meetbladen voor ruwe data in een afgeschermde omgeving. Publiceer uitsluitend goedgekeurde geaggregeerde resultaten.
+
+R10p vereist een herleidbare proef voor iedere E-code, een onafhankelijke toets, een onderbouwde beslissing en een geoefende terugval. Bij onvoldoende zekerheid blijft de keuze voorlopig. Een goed onderbouwde afwijzing is een geldig resultaat. Voltooiing geeft geen opdracht tot uitrol.

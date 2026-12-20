@@ -6,7 +6,7 @@ Een Nederlandstalige praktijkopleiding voor softwareontwikkelaars. Ontwerp, test
 
 1. [AI-basis](module-1.html) — Bepaal welke mails de assistent mag behandelen.
 2. [Lokale LLM’s, hosting, fine-tuning en RAG](module-2.html) — Vergelijk lokale modellen voor Noordzee Verzekeringen.
-3. [Zoeken en RAG](module-3.html) — Beantwoord klantvragen met controleerbaar bewijs.
+3. [HKH · Archiefonderzoek met RAG en Knowledge Graphs](module-3.html) — Vergelijk elf zoekroutes met het [meetplan en de werkbladen](meetplan-hkh.html).
 4. [Softwareontwikkeling met en door AI](module-4.html) — Maak van iedere mail precies één ticket.
 5. [Agents en automatisering](module-5.html) — Laat een planner beslissen over een verlenging.
 6. [Enterprise AI en beveiliging](module-6.html) — Regel documentrechten, modelkeuze en verbruik.
